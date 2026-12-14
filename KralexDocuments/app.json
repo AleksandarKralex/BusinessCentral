@@ -1,0 +1,36 @@
+{
+  "id": "6f2b1c4e-8a3d-4f5b-9c7e-2d1a0b9e4f31",
+  "name": "Kralex Documents",
+  "publisher": "Kralex Food",
+  "version": "1.0.0.0",
+  "brief": "Printable document layouts (delivery note, sales invoice, declaration of conformity).",
+  "description": "Kralex Food printable documents for Business Central: delivery note, sales invoice and declaration of conformity, with Word layouts and translatable labels.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ],
+  "supportedLocales": [
+    "en-US"
+  ]
+}

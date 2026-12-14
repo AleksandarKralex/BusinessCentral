@@ -1,0 +1,594 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Kralex Documents">
+    <body>
+      <group id="body">
+        <trans-unit id="Report 3182940764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declaration of Conformity (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportDataItem 907109761 - Property 1806354803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportDataItem Header - Property RequestFilterHeading</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 76061626" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel CustomerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 1542941690" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel DateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 928571109" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declaration No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel DeclarationNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 659249777" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Note No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel DeliveryNoteNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3569966352" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel DescriptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2623093095" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DECLARATION OF CONFORMITY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel DocumentTitleLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2934480447" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expiry Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel ExpirationDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2930771099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel ExternalDocumentNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3783589672" size-unit="char" translate="yes" xml:space="preserve">
+          <source>We, the undersigned, declare on our own responsibility that the products listed below, delivered with the delivery note referenced above:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel IntroLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3938104762" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel ItemNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 952773960" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lot No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel LotNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 1663725495" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manufacturer / Supplier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel ManufacturerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 1496728504" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name and position</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel NamePositionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 1060023023" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel OrderNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3545681807" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Place and date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel PlaceDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2174691427" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel QuantityLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2857599222" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trade Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel RegistrationNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3058433994" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Signature and stamp</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel SignatureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 892509213" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Signed for and on behalf of</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel SignedForLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2462954986" size-unit="char" translate="yes" xml:space="preserve">
+          <source>have been manufactured, stored and handled under the food safety management system of our company, based on HACCP principles;</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel Statement1Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 4125152903" size-unit="char" translate="yes" xml:space="preserve">
+          <source>comply with the applicable food safety and hygiene requirements, including Regulation (EC) No 178/2002 and Regulation (EC) No 852/2004;</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel Statement2Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3630966504" size-unit="char" translate="yes" xml:space="preserve">
+          <source>are labelled in accordance with Regulation (EU) No 1169/2011 and comply with the product specification agreed with the customer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel Statement3Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 2705943359" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel UnitOfMeasureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLabel 3737299204" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLabel VATRegNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLayout 3745884603 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declaration of conformity per delivery, with lots and expiration dates.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLayout KRXDeclConformityWord - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 3182940764 - ReportLayout 3745884603 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kralex Declaration of Conformity (Word)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Declaration of Conformity - ReportLayout KRXDeclConformityWord - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Note (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportDataItem 907109761 - Property 1806354803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportDataItem Header - Property RequestFilterHeading</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 76061626" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel CustomerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2898685577" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel CustomerNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 477212951" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate / Driver</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel DelegateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3569966352" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel DescriptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1721277456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Note No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel DocumentNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2623093095" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DELIVERY NOTE</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel DocumentTitleLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1198791402" size-unit="char" translate="yes" xml:space="preserve">
+          <source>E-mail</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel EMailLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2934480447" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expiry Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ExpirationDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2930771099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ExternalDocumentNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2184357828" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gross Weight (kg)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel GrossWeightLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3008476901" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ID Document</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel IdentityDocumentLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3499044432" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Issued by</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel IssuedByLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3938104762" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ItemNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 952773960" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lot No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel LotNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1339423791" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Net Weight (kg)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel NetWeightLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1060023023" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel OrderNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3040799434" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel PhoneLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1027969698" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel PostingDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2174691427" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel QuantityLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 766786146" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Received by</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ReceivedByLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2857599222" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trade Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel RegistrationNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3765925314" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ShipmentDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1811756935" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ShipmentMethodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2207515347" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Carrier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ShippingAgentLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 1862618165" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Address</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel ShipToLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3058433994" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Signature</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel SignatureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3791389978" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Supplier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel SupplierLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2410138484" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel TotalLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 2705943359" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel UnitOfMeasureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3737299204" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel VATRegNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLabel 3819306749" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLabel VehicleNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLayout 3528378381 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery note with lot numbers, expiration dates and weights.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLayout KRXDeliveryNoteWord - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 771137831 - ReportLayout 3528378381 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kralex Delivery Note (Word)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Delivery Note - ReportLayout KRXDeliveryNoteWord - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Invoice (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportDataItem 907109761 - Property 1806354803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportDataItem Header - Property RequestFilterHeading</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 308753192" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel BankLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3310014495" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel CurrencyLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 76061626" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel CustomerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2898685577" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel CustomerNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3569966352" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel DescriptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1721277456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel DocumentNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2623093095" size-unit="char" translate="yes" xml:space="preserve">
+          <source>INVOICE</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel DocumentTitleLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 481445982" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Due Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel DueDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1198791402" size-unit="char" translate="yes" xml:space="preserve">
+          <source>E-mail</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel EMailLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2930771099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ExternalDocumentNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 416272378" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IBAN</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel IBANLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3938104762" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ItemNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1067596300" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount excl. VAT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel LineAmountLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3437798555" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disc. %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel LineDiscountLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1060023023" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel OrderNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 4207761921" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Method</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel PaymentMethodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2694455927" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel PaymentTermsLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3040799434" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel PhoneLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1027969698" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel PostingDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2174691427" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel QuantityLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2857599222" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trade Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel RegistrationNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3765925314" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ShipmentDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1811756935" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ShipmentMethodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1862618165" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery Address</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ShipToLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3791389978" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Supplier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel SupplierLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 4020667215" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SWIFT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel SWIFTLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3539842987" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Thank you for your business.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel ThankYouLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 115375267" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total excl. VAT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel TotalExclVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2869287293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount Due</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel TotalInclVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1198113397" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total VAT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel TotalVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2705943359" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel UnitOfMeasureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2786556803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Price</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel UnitPriceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 301924975" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATAmountLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3259128960" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATBaseLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1071970054" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATIdentifierLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 1263156466" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATPctLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 3737299204" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATRegNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLabel 2810814344" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Specification</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLabel VATSpecificationLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLayout 3454478242 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales invoice with VAT specification and bank details.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLayout KRXSalesInvoiceWord - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 1099786516 - ReportLayout 3454478242 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kralex Sales Invoice (Word)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report KRX Sales Invoice - ReportLayout KRXSalesInvoiceWord - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 867527523 - Action 2524505867 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2420212404">
+          <source>Print the Kralex invoice layout for this invoice.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Invoice - Action KRXPrintInvoice - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 867527523 - Action 2524505867 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2420212404">
+          <source>Invoice (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Invoice - Action KRXPrintInvoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3936346734 - Action 2524505867 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3434938165">
+          <source>Print the Kralex invoice layout for the selected invoices.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Invoices - Action KRXPrintInvoice - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3936346734 - Action 2524505867 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3434938165">
+          <source>Invoice (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Invoices - Action KRXPrintInvoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1356130668 - Action 1270084722 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
+          <source>Print the declaration of conformity for the products in this shipment.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipment - Action KRXPrintDeclConformity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1356130668 - Action 1270084722 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
+          <source>Declaration of Conformity (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipment - Action KRXPrintDeclConformity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1356130668 - Action 917747456 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
+          <source>Print the Kralex delivery note for this shipment.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipment - Action KRXPrintDeliveryNote - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1356130668 - Action 917747456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
+          <source>Delivery Note (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipment - Action KRXPrintDeliveryNote - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3836209485 - Action 1270084722 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1840709038">
+          <source>Print the declaration of conformity for the selected shipments.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipments - Action KRXPrintDeclConformity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3836209485 - Action 1270084722 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1840709038">
+          <source>Declaration of Conformity (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipments - Action KRXPrintDeclConformity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3836209485 - Action 917747456 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1840709038">
+          <source>Print the Kralex delivery note for the selected shipments.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipments - Action KRXPrintDeliveryNote - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3836209485 - Action 917747456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1840709038">
+          <source>Delivery Note (Kralex)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KRX Posted Sales Shipments - Action KRXPrintDeliveryNote - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
