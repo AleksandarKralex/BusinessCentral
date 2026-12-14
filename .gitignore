@@ -1,0 +1,8 @@
+.alpackages/
+.snapshots/
+*.app
+rad.json
+*.g.xlf
+!KralexDocuments/Translations/*.g.xlf
+.vscode/launch.json
+__pycache__/
